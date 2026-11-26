@@ -1,0 +1,110 @@
+1) Çay Dəmləmək
+1. mətbəxə get
+2. çaydanı götür
+3. çaydana su doldur
+4. qazi yandir
+5. çaydani qazin uzerine qoy
+6. su qaynadiqdan sonra demliyi götür
+7. dəmliyə 2.3 qasiq quru cay elave et
+8. demliye isdi su tok
+9. çayın deemlenmesi ucun 10 dəqiqə gozle
+10. cay damladikden sonra stəkan götür
+11. stəkana çaydandan biraz qaynar su tok birazda demilkden dem tok
+12. son olaraq dadina baxin
+
+2) E-poçta Daxil Olmaq
+1. isifadeci e-poçta xidmetini giriş sehifesini açir
+2. isdifedeci adi ve sifresini xanalara yazir daxil ol düymesini vurur
+3. daxil olan melumatlar toxlanilmaq ucun servere gonderilir
+4. eger şifre düzdürse
+1. hesaba daxil olunacax
+2. e-poçt qutusu açilir
+5. eger sifre doğru olamsa
+1. sisteme giriş icazesi verilmir
+2. ekeranda xeberdarliq çıxır
+3. şifremi unutdum düymüsinden isdfsde etmek imkani verilir
+6. Proses uğurla daxil olmaqla və ya xəta mesajının göstərilməsi ilə başa çatır.
+
+
+3) Kitabları Rəfə Yığmaq
+1. yerde 0 dan cox kitab var
+2. yerde olan kitablarin sayin her defe 1 vahid azalat
+3. azalan kitablar refe yigilmalidir
+4. yerdeki kitablarin sayi 0 olana qeder azalmalidir
+5. yerdeki kitablarin sayi 0 olanda emeliyyat dayanir
+
+
+4) Onlayn Mağazadan Sifariş
+1. online magazaya gir
+2. beyindiyin ayaqqabini sec
+3. almaq duymseni kilikle
+4. eger hemin mehsulun olcusu qalmayibsa
+5. magaza bunu size bildircey ve basqa ayaqqabilar modelleri teklif edecey
+6. eger olcusu varsa amma bank kartında kifayət qədər pul yoxdursa
+7. sistem xeta vercey ve basqa yola odenis etmeyinizi bildircek 
+ 
+5)Ən Yüksək Qiyməti Tapmaq 
+1. birinci götürdüyün verqi en yüksek bal olaraq qeyd et
+2. bunan sonra götürdüyün vereqi cari bal olaraq qeyd et
+3. eger cari bal > en yuksek bal şerti odenersə hemin cari vereq en yüksek bal olar
+4. şərt ödənmədiyi halda evvel goturelen en yuksek bal olduğu kimi qalacax 
+5. bu proses 29 defe tekrarlanacax 
+6. sonda ise en yüksek bal seçərək elan et  
+
+6) Bankomatdan Pul Çıxarmaq 
+1. müsderi karti bankomata daxiledir
+2.daha sonra PİN-i daxil edir 
+3.PİN doğrudursa balansinizi gosdercey
+ 3.1 balansiniza bereber meblegi yazib hemin meblegi teleb edirsiz
+ 3.1.1 teleb etdiyiniz meblegi musderiye verir 
+ 3.1.2 verdiyi məbləq teleb etdiyiniz mebleqde ola biler kiçik vesaitlerlede  ola biler
+ 3.2 hemin mebeq bankomatda olmayada biler bu zaman "Kifayet qeder vasait yoxdur" yaz
+4.PİN kod düzgün deyilse 
+ 4.1  musderiye 3 cehd  ver
+ 4.2 3 cehdide düzgün yazmasa sistem kart blok et
+
+7) Qəhvə/Avtomat Maşını 
+1.Daxil edilen mebleg=0
+2.Avtomat maşına hər pul daxil olduqda daxil edilen meblegle topla 
+3.Daxil edilen məbləğ=Alınan cəm
+4.Daxil edilen məbləğ = 2 AZN olduqda qəhvə ver
+ 4.1)Ve 1 ci addıma qayıt 
+5.Daxil edilen məbləğ > 2 AZN olduqda qəhvə ver 
+ 5.1)Daxil edilen məbləğ - 2 AZN = Qalığ məbləğ 
+ 5.2)Qalığ məbləği qaytar 
+ 5.3)Və 1ci addıma qayıt 
+6.Daxil edilen məbləğ < 2 AZN olduqda                     
+ 6.1)4 və ya 5 ci addım doğru olana qədər 'Qəhvə 2 AZN'
+ yaızısı ekranda görsənsin 
+ 6.2)4 və ya 5 ci addım doğru olduqda uyğun addıma qayıt
+
+8)Kinoteatr Bilet Sistemi
+ 1.musderinin yasi =x dir
+ 2.y=héftenin gunudur
+ 3.18>x olarsa
+   3.1 18+ film ucun bilet satilmir 
+   3.1.1  eks halda bilet 5azn dir
+ 4. eger x=18 ve ya x>18 olasa 
+  4.1 standart bilet 10azn dir
+  4.2 eger y=çerşenbe günü olarsa
+   4.2.1 bilet telebelere gore 7azn satilir
+
+9)Ağıllı Evin Termostatı 
+1. evin hazirki temperaturu=x
+2. eger x<21 olarsa
+ 2.1 İstilik sistemini (Kombini) yandır
+3 eger x>24 olarsa 
+ 3.1 Kondisioneri yandır
+4. 21<x>24 olarsa 
+ 4.1 butun cihazlari sondur
+
+10): Liftin İdarəolunması
+1. liftin oldugu mertebe =x
+2. senin oldugun mertebe =5ci mertebedir
+3. senin dusmeli oldugun mertebe =3  mertebedir
+4.lift oldugu mertebe ile senin oldugun mertebeni müqayise edir x<5 
+ 4.1 kiçik olduğu ucun her defe 1 mertebe olmaqla qalxir
+ 4.1.1 x=5 olanda dayanir qapilar açılır
+5. indi ise  senin dusmeli oldugun mertebe enmelidi bunun ucun müqayise edir x>3
+ 5.1 x=3 olana qeder x-1 olaraq dovur gedir
+ 5.2 x=3 olduqda lift daynir ve qapini acir
